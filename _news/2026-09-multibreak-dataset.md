@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-The **MultiBreak** dataset is now released on [Hugging Face](#). To request access, see the [data access page]({{ '/multibreak/' | relative_url }}).
+The **MultiBreak** dataset is now released. To request access, see the [data access page]({{ '/multibreak/' | relative_url }}).

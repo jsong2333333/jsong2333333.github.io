@@ -116,6 +116,17 @@
         a.award.btn {
           border-color: var(--global-highlight-color);
         }
+        // A reminder tag, not a link: same shape as the buttons but muted and inert.
+        span.btn.soon {
+          color: var(--global-text-color-light);
+          border: 1px dashed var(--global-text-color-light);
+          padding: 0.25rem 1rem;
+          margin-left: 0;
+          cursor: default;
+          pointer-events: none;
+          user-select: none;
+          box-shadow: none;
+        }
       }
 
       .badges {
