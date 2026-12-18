@@ -102,6 +102,12 @@ cv:
           - Placed top 2 in the majority of TrojAI rounds and top 5 in NeurIPS TDC 2022 (detection track).
 
     Publications:
+      - title: "CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak"
+        publisher: "ICLR 2027"
+        releaseDate: "2027-01-01"
+        url: https://arxiv.org/abs/2610.40926
+        summary: "**J. Song**, X. Liu, W. Yang, M. Feng, C. Guo, Q. Ma, C. Buractaon, A. Ho, W. Chen, C. White"
+
       - title: "MultiBreak: A Scalable and Diverse Multi-turn Jailbreak Benchmark for Evaluating LLM Safety"
         publisher: "ICML 2026"
         releaseDate: "2026-01-01"
